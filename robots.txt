@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tradingpattern.github.io/marisaxique/sitemap.xml
